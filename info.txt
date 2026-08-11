@@ -526,11 +526,13 @@ Virgo
 NGC_4476
 NGC 4476 / NGC 4478
 galáxias lenticulares
+Virgo
 31.000 / 30.000 anos-luz
 55,4 / 52,2 milhões de anos-luz
 
 NGC_6067
 Nuvem Estelar de Norma
+nuvem estelar
 Norma
 16,1 anos-luz
 4620 anos-luz
