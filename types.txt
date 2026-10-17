@@ -3,9 +3,11 @@ Moon_3
 Moon_4
 Venus
 Venus_2
+Venus_3
 Mars
 Jupiter
 Saturn
+Saturn_2
 Uranus
 Neptune_2
 Sun_2
@@ -33,6 +35,7 @@ Aldebaran
 Betelgeuse
 Eta_Carinae
 Rebecca
+Gold_Nugget
 
 #Aglomerados
 Butterfly
@@ -45,7 +48,6 @@ Wishing_Well
 Fuyue
 Messier_13
 47_Tucanae
-Ink_Drop
 Messier_10
 NGC_346
 NGC_362
@@ -56,11 +58,12 @@ Messier_4
 Omega_Centauri
 Messier_22_2
 NGC_6067
+Ink_Spot
+Gold_Nugget
 
 #Nebulosas
 Ghost_of_Jupiter
 Southern_Ring
-Ink_Drop
 NGC_346
 Bug
 Tarantula
@@ -73,6 +76,8 @@ NGC_3918
 Trifid
 Swan_2
 Lagoon_2
+Ink_Spot
+Dumbbell
 
 #Galáxias
 Blackeye
