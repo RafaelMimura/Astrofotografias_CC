@@ -243,13 +243,6 @@ Grus
 140.000 / 74.500 / 87.700 anos-luz
 69,1 / 84,5 / 62,7 milhões de anos-luz
 
-Ink_Drop
-Gota de Tinta
-aglomerado aberto / nebulosa escura
-Sagittarius
-9,14 anos-luz
-5235 anos-luz
-
 Messier_10
 Messier 10
 aglomerado globular
@@ -536,3 +529,38 @@ nuvem estelar
 Norma
 16,1 anos-luz
 4620 anos-luz
+
+Ink_Spot
+Gota de Tinta
+aglomerado aberto / nebulosa escura
+Sagittarius
+9,14 anos-luz
+5230 anos-luz
+
+Gold_Nugget
+M Centauri / Aglomerado da Pepita de Ouro
+estrela gigante amarela / aglomerado globular
+Centaurus
+7,22x Sol / 95,0 anos-luz
+262 anos-luz / 35.900 anos-luz
+
+Dumbbell
+Nebulosa do Haltere
+nebulosa planetária
+Vulpecula
+2,88 anos-luz
+1270 anos-luz
+
+Saturn_2
+Saturno
+planeta gigante gasoso
+-
+121.000 km
+1,43 bilhões de km
+
+Venus_3
+Vênus
+planeta rochoso
+-
+12.100 km
+108 milhões de km
