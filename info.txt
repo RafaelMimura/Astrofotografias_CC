@@ -59,7 +59,7 @@ Aglomerado do Diamante
 aglomerado aberto
 Carina
 24,0 anos-luz
-1300
+1300 anos-luz
 
 Butterfly
 Aglomerado da Borboleta
@@ -109,13 +109,6 @@ estrela subgigante azul / estrela jovem azul
 Scorpius
 5,60x / 3,90x Sol
 474 / 501 anos-luz
-
-Jupiter
-Júpiter
-planeta gigante gasoso
--
-143.000 km
-778 milhões de km
 
 Hadar
 Hadar
@@ -201,20 +194,6 @@ planeta gigante gasoso
 121.000 km
 1,43 bilhões de km
 
-Neptune_2
-Netuno
-planeta gigante de gelo
--
-49.500 km
-4,50 bilhões de km
-
-47_Tucanae
-47 Tucanae
-aglomerado globular
-Tucana
-120 anos-luz
-14.500 anos-luz
-
 Achernar
 Achernar
 estrela jovem azul
@@ -249,13 +228,6 @@ aglomerado globular
 Ophiuchus
 83,2 anos-luz
 14.300 anos-luz
-
-NGC_346
-NGC 346
-aglomerado aberto / berçário estelar
-Tucana
-121 anos-luz
-210.000 anos-luz
 
 NGC_362
 NGC 362
@@ -460,13 +432,6 @@ Corvus
 258.000 anos-luz
 71,8 milhões de anos-luz
 
-Trifid
-Nebulosa Trífida
-berçário estelar
-Sagittarius
-42 anos-luz
-4109 anos-luz
-
 Swan_2
 Nebulosa do Cisne
 berçário estelar
@@ -551,7 +516,7 @@ Vulpecula
 2,88 anos-luz
 1270 anos-luz
 
-Saturn_2
+Saturn_3
 Saturno
 planeta gigante gasoso
 -
@@ -564,3 +529,59 @@ planeta rochoso
 -
 12.100 km
 108 milhões de km
+
+Jupiter_3
+Júpiter
+planeta gigante gasoso
+-
+143.000 km
+778 milhões de km
+
+Jewel_Box
+Caixinha de Jóias
+aglomerado aberto
+Crux
+14,7 anos-luz
+6490 anos-luz
+
+Neptune_3
+Netuno
+planeta gigante de gelo
+-
+49.500 km
+4,50 bilhões de km
+
+47_Tucanae_2
+47 Tucanae
+aglomerado globular
+Tucana
+120 anos-luz
+14.500 anos-luz
+
+Moon_5
+Lua
+satélite natural
+-
+3480 km
+384.000 km
+
+NGC_346_2
+NGC 346
+aglomerado aberto / berçário estelar
+Tucana
+121 anos-luz
+210.000 anos-luz
+
+Trifid_2
+Nebulosa Trífida
+berçário estelar
+Sagittarius
+42 anos-luz
+4109 anos-luz
+
+Canopus
+Canopus
+estrela gigante branca
+Carina
+9,81x Sol
+310 anos-luz

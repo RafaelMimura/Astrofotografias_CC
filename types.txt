@@ -1,15 +1,16 @@
 #Sistema Solar
 Moon_3
 Moon_4
+Moon_5
 Venus
 Venus_2
 Venus_3
 Mars
-Jupiter
+Jupiter_3
 Saturn
-Saturn_2
+Saturn_3
 Uranus
-Neptune_2
+Neptune_3
 Sun_2
 
 #Estrelas
@@ -36,6 +37,7 @@ Betelgeuse
 Eta_Carinae
 Rebecca
 Gold_Nugget
+Canopus
 
 #Aglomerados
 Butterfly
@@ -47,9 +49,7 @@ Stingray
 Wishing_Well
 Fuyue
 Messier_13
-47_Tucanae
 Messier_10
-NGC_346
 NGC_362
 Messier_2
 Messier_15
@@ -60,11 +60,13 @@ Messier_22_2
 NGC_6067
 Ink_Spot
 Gold_Nugget
+Jewel_Box
+47_Tucanae
+NGC_346
 
 #Nebulosas
 Ghost_of_Jupiter
 Southern_Ring
-NGC_346
 Bug
 Tarantula
 Crab
@@ -73,11 +75,12 @@ Orion
 Carina_2
 Ring_2
 NGC_3918
-Trifid
 Swan_2
 Lagoon_2
 Ink_Spot
 Dumbbell
+Trifid_2
+NGC_346
 
 #Galáxias
 Blackeye
